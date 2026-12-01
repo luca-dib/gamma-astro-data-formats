@@ -65,7 +65,7 @@ Recommended axis order: ``ENERGY``, ``DETX``, ``DETY``, ``RAD``.
 
 Header keywords:
 
-As explained in :ref:`hduclass`, the following header keyword should be used to
+As explained in :ref:`hduclass`, the following header keywords should be used to
 declare the type of HDU:
 
 * ``HDUDOC``   = 'https://github.com/open-gamma-ray-astro/gamma-astro-data-formats'
