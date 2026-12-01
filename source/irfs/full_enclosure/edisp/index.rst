@@ -34,7 +34,7 @@ Recommended axis order: ``ENERGY``, ``MIGRA``, ``THETA``
 
 Header keywords:
 
-As explained in :ref:`hduclass`, the following header keyword should be used to
+As explained in :ref:`hduclass`, the following header keywords should be used to
 declare the type of HDU:
 
 * ``HDUDOC``   = 'https://github.com/open-gamma-ray-astro/gamma-astro-data-formats'
@@ -59,10 +59,10 @@ Columns:
 
 * ``ENERG_LO``, ``ENERG_HI`` -- ndim: 1, unit: TeV
     * True energy axis
-* ``MIGRA_LO``, ``MIGRA_HI`` -- ndim: 1, unit: dimensionless
-    * Energy migration axis (defined above)
 * ``DETX_LO``, ``DETX_HI``, ``DETX_LO``, ``DETY_HI`` -- ndim: 1, unit: deg
     * Field of view coordinate axes (see :ref:`coords-fov`)
+* ``MIGRA_LO``, ``MIGRA_HI`` -- ndim: 1, unit: dimensionless
+    * Energy migration axis (defined above)
 * ``MATRIX`` -- ndim: 4, unit: dimensionless
     * Energy dispersion :math:`dP/d\mu`, see :ref:`iact-edisp`.
 
@@ -70,7 +70,7 @@ Recommended axis order: ``ENERGY``, ``DETX``, ``DETY``, ``MIGRA``
 
 Header keywords:
 
-As explained in :ref:`hduclass`, the following header keyword should be used to
+As explained in :ref:`hduclass`, the following header keywords should be used to
 declare the type of HDU:
 
 * ``HDUDOC``   = 'https://github.com/open-gamma-ray-astro/gamma-astro-data-formats'
